@@ -1,0 +1,152 @@
+.not-found-page {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+    padding: 20px;
+}
+
+
+/* ASCII Car */
+
+.car-404 {
+
+    font-family: monospace;
+
+    font-size: 20px;
+
+    line-height: 1.2;
+
+    color: #f39c12;
+
+    margin-bottom: 30px;
+
+    animation: floatCar 3s ease-in-out infinite;
+}
+
+
+.not-found-page h1 {
+
+    font-size: 140px;
+
+    font-weight: bold;
+
+    color: #f39c12;
+
+    line-height: 1;
+
+    margin-bottom: 10px;
+}
+
+
+.not-found-page h2 {
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+}
+
+
+.not-found-page p {
+
+    color: #ccc;
+
+    max-width: 500px;
+
+    margin-bottom: 30px;
+
+    line-height: 1.8;
+}
+
+
+.not-found-page .btn {
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.not-found-page .btn:hover {
+
+    transform: translateY(-3px);
+}
+
+
+/* Floating Car Animation */
+
+@keyframes floatCar {
+
+    0% {
+
+        transform: translateY(0px);
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+    }
+
+    100% {
+
+        transform: translateY(0px);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .car-404 {
+
+        font-size: 14px;
+    }
+
+    .not-found-page h1 {
+
+        font-size: 90px;
+    }
+
+    .not-found-page h2 {
+
+        font-size: 28px;
+    }
+
+}
+
+.car-svg {
+    width: 220px;
+
+    animation: driveAway 4s linear infinite;
+}
+
+@keyframes driveAway {
+
+    0% {
+
+        transform:
+            translateX(-300px);
+    }
+
+    100% {
+
+        transform:
+            translateX(300px);
+    }
+
+}

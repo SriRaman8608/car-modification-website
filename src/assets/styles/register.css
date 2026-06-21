@@ -1,0 +1,120 @@
+.register-page {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 130px 20px;
+}
+
+
+/* card */
+
+.register-card {
+
+  width: 100%;
+
+  max-width: 550px;
+
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(14px);
+
+
+  border:
+  1px solid rgba(255,255,255,0.12);
+
+
+  border-radius: 25px;
+
+
+  padding: 45px;
+
+
+  color: white;
+
+
+  box-shadow:
+  0 20px 40px rgba(0,0,0,0.35);
+}
+
+
+
+/* title */
+
+
+.register-card h1 {
+
+  text-align: center;
+
+  font-size: 42px;
+
+  font-weight: bold;
+}
+
+
+
+.register-subtitle {
+
+  text-align: center;
+
+  color: #ccc;
+
+  margin-bottom: 35px;
+}
+
+
+
+
+/* password */
+
+.password-wrapper {
+
+  position: relative;
+}
+
+
+.password-toggle {
+
+  position: absolute;
+
+  right: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  cursor: pointer;
+
+  color: #ccc;
+}
+
+
+
+
+
+/* link */
+
+.login-text {
+
+  text-align: center;
+
+  margin-top: 25px;
+
+  color: #ccc;
+}
+
+
+.login-text a {
+
+  margin-left: 8px;
+
+  color: #f39c12;
+
+  text-decoration: none;
+}

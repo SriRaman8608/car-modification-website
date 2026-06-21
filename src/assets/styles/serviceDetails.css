@@ -1,0 +1,406 @@
+.service-detail-page {
+
+    min-height: 100vh;
+
+    padding-top: 130px;
+
+    padding-bottom: 80px;
+}
+
+
+
+/* =====================
+   MAIN CARD
+===================== */
+
+.service-detail-card {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    color: white;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    align-items: center;
+}
+
+
+
+.detail-image {
+
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 20px;
+
+    display: block;
+}
+
+
+
+.detail-content {
+
+    padding: 30px;
+}
+
+
+
+.detail-content h1 {
+
+    font-size: 48px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+
+
+.detail-content p {
+
+    color: #ccc;
+
+    line-height: 1.8;
+}
+
+
+
+.detail-content ul {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin-top: 20px;
+}
+
+
+
+.detail-content li {
+
+    margin-bottom: 12px;
+
+    color: #eee;
+}
+
+
+
+.detail-content h2 {
+
+    color: #f39c12;
+
+    margin: 30px 0;
+}
+
+
+
+/* =====================
+   BEFORE & AFTER
+===================== */
+
+.before-after-section {
+
+    margin-top: 80px;
+}
+
+
+
+.before-after-section h2 {
+
+    color: white;
+
+    font-size: 42px;
+
+    font-weight: bold;
+}
+
+
+
+.before-after-card {
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    transition: 0.4s ease;
+
+    height: 100%;
+}
+
+
+
+.before-after-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+      0 15px 30px rgba(243,156,18,0.25);
+}
+
+
+
+.before-after-card h4 {
+
+    color: #f39c12;
+
+    margin-bottom: 15px;
+}
+
+
+
+.before-after-card img {
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 15px;
+
+    transition: 0.4s ease;
+}
+
+
+
+.before-after-card:hover img {
+
+    transform: scale(1.03);
+}
+
+
+
+/* =====================
+   MORE CUSTOMIZATIONS
+===================== */
+
+.related-services {
+
+    margin-top: 80px;
+}
+
+
+
+.related-services h2 {
+
+    color: white;
+
+    font-size: 42px;
+
+    font-weight: bold;
+}
+
+
+
+.related-card {
+
+    cursor: pointer;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+
+    height: 100%;
+}
+
+
+
+.related-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+      0 15px 30px rgba(243,156,18,0.25);
+}
+
+
+
+.related-card img {
+
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+
+.related-content {
+
+    padding: 18px;
+
+    text-align: center;
+}
+
+
+
+.related-content h4 {
+
+    color: white;
+
+    margin-bottom: 8px;
+
+    font-size: 22px;
+}
+
+
+
+.related-content span {
+
+    color: #f39c12;
+
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+
+
+/* =====================
+   MOBILE
+===================== */
+
+@media (max-width: 768px) {
+
+    .detail-image {
+
+        height: 260px;
+    }
+
+    .before-after-card img {
+
+        height: 220px;
+    }
+
+    .detail-content {
+
+        padding: 25px 0;
+    }
+
+    .detail-content h1 {
+
+        font-size: 34px;
+    }
+
+    .before-after-section h2,
+    .related-services h2 {
+
+        font-size: 30px;
+    }
+
+}
+
+/* =====================
+   FAQ ACCORDION
+===================== */
+
+.faq-section {
+
+    margin-top: 80px;
+}
+
+
+.faq-section h2 {
+
+    color: white;
+
+    font-size: 42px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* accordion item */
+
+.custom-accordion .accordion-item {
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    border-radius: 16px !important;
+
+    overflow: hidden;
+
+    margin-bottom: 15px;
+}
+
+
+/* question */
+
+.custom-accordion .accordion-button {
+
+    background: transparent;
+
+    color: white;
+
+    font-weight: 600;
+
+    box-shadow: none;
+}
+
+
+/* when open */
+
+.custom-accordion .accordion-button:not(.collapsed) {
+
+    background: rgba(243,156,18,0.15);
+
+    color: #f39c12;
+}
+
+
+/* answer */
+
+.custom-accordion .accordion-body {
+
+    color: #ddd;
+
+    line-height: 1.7;
+
+    background: transparent;
+}
+
+
+/* remove default focus */
+
+.custom-accordion .accordion-button:focus {
+
+    box-shadow: none;
+}

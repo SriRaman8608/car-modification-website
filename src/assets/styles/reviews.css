@@ -1,0 +1,148 @@
+.reviews-page {
+
+  min-height: 100vh;
+
+  padding-top: 140px;
+  padding-bottom: 80px;
+}
+
+/* heading */
+.review-heading {
+
+  color: white;
+
+  font-size: 50px;
+
+  margin-bottom: 50px;
+}
+
+/* review form */
+.review-form-card {
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  border-radius: 18px;
+
+  padding: 35px;
+
+  color: white;
+}
+
+/* form fields */
+.review-form-card .form-control {
+
+  background: rgba(255,255,255,0.08);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  color: white;
+
+  padding: 12px;
+}
+
+/* placeholder */
+.review-form-card .form-control::placeholder {
+  color: #bbb;
+}
+
+/* focus */
+.review-form-card .form-control:focus {
+
+  background: rgba(255,255,255,0.08);
+
+  border-color: #f39c12;
+
+  color: white;
+
+  box-shadow: none;
+}
+
+/* review cards */
+.review-card {
+
+  background: rgba(255,255,255,0.06);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  border-radius: 18px;
+
+  padding: 30px;
+
+  color: white;
+
+  height: 100%;
+
+  transition: 0.4s ease;
+}
+
+.service-badge {
+
+  display: inline-block;
+
+  background:
+    rgba(243,156,18,0.15);
+
+  color: #f39c12;
+
+  border:
+    1px solid rgba(243,156,18,0.3);
+
+  padding: 6px 14px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  margin-bottom: 15px;
+}
+
+/* hover */
+.review-card:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 10px 30px rgba(243,156,18,0.25);
+}
+
+/* stars */
+.stars {
+
+  color: #f39c12;
+
+  font-size: 20px;
+
+  margin: 15px 0;
+}
+
+/* review text */
+.review-card p {
+
+  color: #ddd;
+
+  line-height: 1.7;
+}
+
+/* select dropdown */
+.review-form-card select {
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+}
+
+/* dropdown options */
+.review-form-card select option {
+
+  background: #1a1a1a;
+
+  color: white;
+}

@@ -1,0 +1,248 @@
+/* navbar */
+.navbar {
+
+  background: rgba(0,0,0,0.55);
+
+  backdrop-filter: blur(10px);
+
+  z-index: 1000;
+
+  padding: 18px 0;
+}
+
+/* nav links */
+.navbar .nav-link {
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #f39c12;
+}
+
+/* login icon */
+.login-icon svg {
+  font-size: 22px;
+}
+
+/* search bar */
+.navbar-search {
+
+  width: 350px;
+}
+
+.navbar-search input {
+
+  width: 100%;
+
+  background: rgba(255,255,255,0.08);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  color: white;
+
+  padding: 10px 18px;
+
+  border-radius: 30px;
+
+  outline: none;
+}
+
+/* placeholder */
+.navbar-search input::placeholder {
+  color: #bbb;
+}
+
+
+/* mega menu parent */
+.mega-menu-parent {
+  position: relative;
+}
+
+/* mega menu */
+.mega-menu {
+
+  position: absolute;
+
+  top: 100%;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 300px;
+
+  background: rgba(20,20,20,0.98);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+
+  padding: 28px;
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: 0.3s ease;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* show mega menu */
+.mega-menu-parent:hover .mega-menu {
+
+  opacity: 1;
+
+  visibility: visible;
+
+  top: 120%;
+}
+
+.mega-content {
+
+  display: flex;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 15px;
+
+  align-items: start;
+  
+  min-width: 0;
+}
+
+/* columns */
+.mega-column {
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+/* heading */
+.mega-column h5 {
+
+  color: #f39c12;
+
+  margin-bottom: 15px;
+}
+
+/* links */
+.mega-column a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin-bottom: 10px;
+
+  transition: 0.3s ease;
+}
+
+/* hover */
+.mega-column a:hover {
+
+  color: #f39c12;
+
+  transform: translateX(5px);
+}
+
+/* custom mobile toggle */
+.custom-toggler {
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  background: rgba(255,255,255,0.05);
+
+  color: white;
+
+  width: 52px;
+  height: 52px;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s ease;
+}
+
+/* remove bootstrap shadow */
+.custom-toggler:focus {
+  box-shadow: none;
+}
+
+/* icon */
+.custom-toggler svg {
+
+  font-size: 24px;
+}
+
+/* hover */
+.custom-toggler:hover {
+
+  background: rgba(255,255,255,0.1);
+
+  color: #f39c12;
+}
+
+.profile-menu {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+
+.profile-icon {
+
+  font-size: 26px;
+
+  color: #f39c12;
+}
+
+
+.logout-btn {
+
+  background: transparent;
+
+  border: 1px solid #f39c12;
+
+  color: white;
+
+  padding: 6px 15px;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  transition: 0.3s ease;
+}
+
+
+.logout-btn:hover {
+
+  background: #f39c12;
+
+  color: black;
+}

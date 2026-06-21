@@ -1,0 +1,158 @@
+.footer {
+
+  background: #000;
+
+  padding: 70px 0 20px;
+
+  color: white;
+
+  border-top: 2px solid #f39c12;
+}
+
+/* logo */
+.footer-logo {
+
+  color: #f39c12;
+
+  font-size: 32px;
+
+  font-weight: bold;
+
+  margin-bottom: 15px;
+}
+
+/* headings */
+.footer h5 {
+
+  color: #f39c12;
+
+  margin-bottom: 20px;
+
+  font-weight: 600;
+}
+
+/* description */
+.footer p {
+
+  color: #bdbdbd;
+
+  line-height: 1.8;
+
+  margin-bottom: 12px;
+}
+
+/* list */
+.footer ul {
+
+  list-style: none;
+
+  padding: 0;
+
+  margin: 0;
+}
+
+.footer ul li {
+
+  margin-bottom: 12px;
+}
+
+/* links */
+.footer a {
+
+  color: #bdbdbd;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+
+  color: #f39c12;
+
+  padding-left: 5px;
+}
+
+/* social icons */
+.social-icons {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 15px;
+}
+
+.social-icons a {
+
+  width: 42px;
+
+  height: 42px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #1a1a1a;
+
+  color: white;
+
+  font-size: 18px;
+
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+
+  background: #f39c12;
+
+  color: black;
+
+  transform: translateY(-5px);
+}
+
+/* divider */
+.footer hr {
+
+  border-color: rgba(255,255,255,0.15);
+
+  margin: 35px 0 20px;
+}
+
+/* bottom section */
+.footer-bottom {
+
+  text-align: center;
+}
+
+.footer-bottom p {
+
+  color: #888;
+
+  margin: 0;
+
+  font-size: 14px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+
+  .footer {
+
+    text-align: center;
+  }
+
+  .social-icons {
+
+    justify-content: center;
+  }
+
+  .footer-logo {
+
+    font-size: 28px;
+  }
+}

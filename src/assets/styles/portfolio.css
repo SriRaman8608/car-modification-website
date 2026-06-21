@@ -1,0 +1,359 @@
+.portfolio-page {
+
+  min-height: 100vh;
+
+  padding-top: 120px;
+
+  padding-bottom: 80px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #0f172a,
+      #1e293b,
+      #111827
+    );
+}
+
+.portfolio-page h1 {
+
+  color: white;
+}
+
+.portfolio-subtitle {
+
+  color: #ccc;
+
+  margin-bottom: 40px;
+}
+
+/* Filters */
+
+.filter-buttons {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 40px;
+}
+
+.filter-buttons button {
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 30px;
+
+  background: #f39c12;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.filter-buttons button:hover {
+
+  transform: translateY(-3px);
+}
+
+/* Gallery */
+
+.gallery-card {
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  height: 280px;
+}
+
+.gallery-card img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.4s;
+}
+
+.gallery-card:hover img {
+
+  transform: scale(1.08);
+}
+
+/* =====================
+   MODAL VIEWER
+===================== */
+
+.image-modal {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0,0,0,0.92);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  z-index: 9999;
+}
+
+
+/* image */
+
+.modal-image {
+
+  max-width: 85%;
+
+  max-height: 85vh;
+
+  border-radius: 18px;
+
+  object-fit: contain;
+
+  animation: zoomIn 0.3s ease;
+}
+
+
+@keyframes zoomIn {
+
+  from {
+
+    transform: scale(0.8);
+
+    opacity: 0;
+
+  }
+
+
+  to {
+
+    transform: scale(1);
+
+    opacity: 1;
+
+  }
+
+}
+
+
+/* close */
+
+.close-modal {
+
+  position: absolute;
+
+  top: 25px;
+
+  right: 40px;
+
+  color: white;
+
+  font-size: 55px;
+
+  cursor: pointer;
+}
+
+
+
+/* buttons */
+
+.modal-btn {
+
+  position: absolute;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background: #f39c12;
+
+  color: black;
+
+  font-size: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.modal-btn:hover {
+
+  transform:
+    translateY(-50%)
+    scale(1.1);
+}
+
+
+.prev-btn {
+
+  left: 40px;
+}
+
+
+.next-btn {
+
+  right: 40px;
+}
+
+
+/* counter */
+
+.image-counter {
+
+  position: absolute;
+
+  bottom: 35px;
+
+  color: white;
+
+  font-size: 18px;
+
+  background: rgba(255,255,255,0.1);
+
+  padding: 8px 20px;
+
+  border-radius: 30px;
+}
+
+/* =========================
+   FILTER ANIMATION
+========================= */
+
+.portfolio-animate {
+
+  animation: fadeUp 0.5s ease;
+}
+
+
+@keyframes fadeUp {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+  }
+
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+
+/* =========================
+   IMAGE CATEGORY OVERLAY
+========================= */
+
+
+.gallery-card {
+
+  position: relative;
+
+  cursor: pointer;
+}
+
+
+.gallery-overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,0.75),
+      transparent
+    );
+
+
+  display: flex;
+
+  align-items: flex-end;
+
+  padding: 20px;
+
+
+  opacity: 0;
+
+  transition: 0.3s ease;
+}
+
+
+/* show overlay */
+
+.gallery-card:hover .gallery-overlay {
+
+  opacity: 1;
+}
+
+
+.gallery-overlay span {
+
+  background: #f39c12;
+
+  color: black;
+
+  padding: 8px 18px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+}
+
+
+
+/* =========================
+   ACTIVE FILTER BUTTON
+========================= */
+
+
+.filter-buttons button {
+
+  transition: 0.3s ease;
+}
+
+
+.active-filter {
+
+  background: white !important;
+
+  color: black;
+
+  transform: scale(1.08);
+}
